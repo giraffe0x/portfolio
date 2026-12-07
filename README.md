@@ -3,10 +3,8 @@ I currently audit smart contracts at [@GuardianAudits](https://twitter.com/Guard
 
 Before that, I worked as a Solidity developer at a DeFi protocol, where I built and maintained yield-staking vaults.
 
-Highlights:<br>
+Contest Highlights:<br>
 [Sherlock Profile](https://audits.sherlock.xyz/watson/giraffe)<br>
-[Cantina Profile](https://cantina.xyz/u/giraffe0x)<br>
-[2024 reivew](https://x.com/giraffe0x/status/1873628961038901579)<br>
 
 For private audits, please contact me through [Twitter](https://twitter.com/giraffe0x) or [Telegram](https://t.me/Nic_giraffe0x).
 
