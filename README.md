@@ -13,13 +13,20 @@ For private audits, please contact me through [Twitter](https://twitter.com/gira
 ## Past engagements
 | Date     	| Protocol    	| Type                  	| Language 	| Report                                                                                                	|
 |----------	|-------------	|-----------------------	|----------	|-------------------------------------------------------------------------------------------------------	|
-| Feb 2026 | GMX V2 | Perpetuals | Solidity | TBA
-| Jan 2026 | Limit Break Pt 2 | AMM / Hooks | Solidity | TBA
-| Sep 2025 | Limit Break | AMM / Hooks | Solidity | TBA
-| Aug 2025 | True Markets | AMM | Solidity | TBA
-| Aug 2025 | Impermax | Aerodrome Staking Contracts | Solidity | TBA
+| Nov 2026 | GMX V2.2.1 | Perpetuals | Solidity | [Report](https://github.com/GuardianAudits/Audits/blob/main/GMX/2026-11-26_GMX_V2.2.1_Review.pdf)
+| Oct 2026 | RAAC | Lending | Solidity | [Report](https://github.com/GuardianAudits/Audits/blob/main/raac.io/2026-10-28_raac.io_RAAC_Core_Contracts.pdf)
+| Sep 2026 | Glider | Async NAV / yield vaults | Solidity | [Report](https://github.com/GuardianAudits/Audits/blob/main/Glider/2026-09-18_Glider_Protocol_Review.pdf)
+| Jul 2026 | GMX V2.3 | Perpetuals | Solidity | [Report](https://github.com/GuardianAudits/Audits/blob/main/GMX/2026-07-29_GMX_V2.3_Pre-Review.pdf)
+| Jun 2026 | Jupiter Offerbook | NFT lending | Rust | TBA
+| May 2026 | Footium | Gaming | Solidity | TBA
+| Apr 2026 | Tenor Morpho | Fixed-rate lending | Solidity | [Report](https://github.com/GuardianAudits/Audits/blob/main/Tenor/2026-05-29_Tenor_Morpho_Integration_Review.pdf)
+| Feb 2026 | GMX V2 | Perpetuals | Solidity | [Report](https://github.com/GuardianAudits/Audits/blob/main/GMX/2026-06-12_GMX_V2.pdf)
+| Jan 2026 | Limit Break Pt 2 | AMM / Hooks | Solidity | [Report](https://github.com/GuardianAudits/Audits/blob/main/LimitBreak/2026-05-01_LimitBreak_Round_Two.pdf)
+| Sep 2025 | Limit Break | AMM / Hooks | Solidity | [Report](https://github.com/GuardianAudits/Audits/blob/main/LimitBreak/2025-11-19_LimitBreak_AMM_Review.pdf)
+| Aug 2025 | True Markets | AMM | Solidity | [Report](https://github.com/GuardianAudits/Audits/blob/main/Trueo/Trueo_Uni_V4_Review_report.pdf)
+| Aug 2025 | Impermax | Aerodrome Staking Contracts | Solidity | [Report](https://github.com/GuardianAudits/Audits/blob/main/Impermax/2025-08-12_Impermax_Tokenized_Aerodrome_Position.pdf)
 | Jul 2025 | Foil | AMM | Solidity | TBA
-| Jul 2025 | Purrswap Aerodrome | Staking / Voting | Solidity | TBA
+| Jul 2025 | Purrswap Aerodrome | Staking / Voting | Solidity | [Report](https://github.com/GuardianAudits/Audits/blob/main/AbracadabraMoney/2025-08-06_AbracadabraMoney_PurrSwap_Aerodrome.pdf)
 | Jun 2025 | Gamma Strategies | AMM Vault / Uniswap V4 integration / Algebra | Solidity | TBA
 | Jun 2025 | M0 | Uniswap V4 Integration | Solidity | [Report](https://github.com/GuardianAudits/Audits/blob/main/M0/M0_Uniswap_V4_Hooks_report.pdf)
 | May 2025 | Purrswap | AMM | Solidity | TBA
@@ -29,9 +36,9 @@ For private audits, please contact me through [Twitter](https://twitter.com/gira
 | Mar 2025 | Polynomial | Perpetuals Exchange | Solidity | TBA 
 | Mar 2025 | Abracadabra Money | Purrswap AMM | Solidity | TBA 
 | Mar 2025 | Orderly | LayerZero Solana | Rust | [Report](https://github.com/GuardianAudits/Audits/blob/main/Orderly/2025-03-21_Orderly_Solana_Staking.pdf)
-| Feb 2025 | Abracadabra Money | Arbitrum Migration | Solidity | TBA 
+| Feb 2025 | Abracadabra Money | Arbitrum Migration | Solidity | [Report](https://github.com/GuardianAudits/Audits/blob/main/AbracadabraMoney/2025-02-27_AbracadabraMoney_Arbitrum_MIMv2_Migration.pdf) 
 | Jan 2025 | Synthetix | Treasury Markets | Solidity | TBA 
-| Jan 2025 | True Markets | Prediction Markets | Solidity | [Report](https://github.com/GuardianAudits/Audits/blob/main/Truemarkets/2025-03-18_Truemarkets_Report.pdf) 
+| Jan 2025 | True Markets | Prediction Markets | Solidity | [Report](https://github.com/GuardianAudits/Audits/blob/main/Trueo/Trueo_Final_Report_Updated.pdf) 
 | Dec 2024 | Mux | Perpetuals | Solidity | [Report](https://github.com/GuardianAudits/Audits/blob/main/MUX/2025-02-06_MUX_Perps.pdf)
 | Nov 2024 | Foil | Concentrated Liquidity, Vaults | Solidity | [Report](https://github.com/GuardianAudits/Audits/blob/main/Foil/2025-01-13_Foil_Vault.pdf)
 | Oct 2024 | Zap | Defi / Staking | Solidity | TBA
